@@ -1,0 +1,12 @@
+id_a,id_b,is_duplicate,note
+1000013,1000014,1,same name and address, conflicting title/sex (data entry inconsistency)
+1000013,1000016,1,same address, name typo (Cooper vs Coopr)
+1000014,1000016,1,same address, name typo, transitive duplicate
+1000019,1000020,1,exact duplicate record
+1000024,1000025,1,same name and address, different email format
+1000030,1000031,1,name and street typo variants (Fischer/Fisher, Forest/Forrest)
+1000032,1000033,1,name and street typo variants (Mueller/Muller, Rd/Road)
+1000017,1000018,0,same name, completely different city and address (common name collision)
+1000013,1000022,0,same city, unrelated person
+1000019,1000029,0,same city, unrelated person
+1000026,1000027,0,different unrelated people in same metro area

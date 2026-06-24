@@ -1,0 +1,9 @@
+large/
+*.pyc
+__pycache__/
+.env
+*.zip
+.venv/
+openclaude.md
+/readme.md
+/PROGRESS.md
